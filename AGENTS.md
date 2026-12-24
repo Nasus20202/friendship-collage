@@ -4,7 +4,7 @@
 
 - Frontend: Vite, React, TypeScript in `src/`.
 - E2E tests: `tests/e2e/`.
-- OpenSpec specs: `openspec/specs/`.
+- OpenSpec specs: `openspec/specs/`. OpenSpec tooling is installed globally — run `openspec init --scope global` once per machine, not per repo.
 
 ## Conventions
 
